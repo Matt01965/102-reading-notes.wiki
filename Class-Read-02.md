@@ -1,4 +1,6 @@
+# Why does this topic matter as it relates to what you are studying in this module?
 
+- This module is very important because it allows us to disassemble then reassemble a PC. You need to be very proficient in this area because you are going to be doing this a ton in your career. Each piece that the computer contains is very crucial to the operations of a computer.
 
 # Which is better in a CPU, more cores or higher speed? Under which circumstances is that true? How many CPU cores does a computer need?
 
