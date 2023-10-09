@@ -16,7 +16,7 @@
 
 # Think about others with a background similar to yours. How would you explain to them the key parts of a computer, in a way they’d best connect with?
 
-- I would explain to them by taking each part one by one and explaining it and listening to any questions they had. In my opinion its better to get hands on and let them actually hold and see each piece! 
+- I would explain to them by taking each part one by one and explaining it and listening to any questions they had. In my opinion its better to get hands on and let them actually hold and see each piece! I would tell them that the CPU is the brains of the operation and the motherboard allows everything to connect to each other. Basically it important to inform people that everything works in uniform! 
 
 ## Things I want to know more about
 
