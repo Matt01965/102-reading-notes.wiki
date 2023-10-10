@@ -20,4 +20,5 @@
 
 
 ## Things I want to know more about
-- 
+
+- This is an incredible software!  I have ever even heard of it before! I want to actually use it and fiddle around with it to actually see how it works on a day to day basis
