@@ -16,7 +16,7 @@
 
 # How do I install software from the command line?
 
-- 
+- By using a apt- get or a sudo apt get installation. Apt being an advanced package tool. 
 
 
 ## Things I want to know more about
