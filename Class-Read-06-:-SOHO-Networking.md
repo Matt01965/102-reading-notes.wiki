@@ -4,7 +4,7 @@
 
 # What makes the Linksys WRT54GL famous?
 
--
+- It is so famous because it offers little no to issues to its users even after a decade. It is probably the most reliable router ever made if we are being honest.
 
 # Given it’s age, why do people continue to buy the Linksys WRT54GL?
 
