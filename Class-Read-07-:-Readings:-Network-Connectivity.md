@@ -1,6 +1,6 @@
 # Why is this topic important?
 
--
+- This is a very important topic for us because we are going to be remoting into our lab  computers constantly within this program so we need to start to get some sort of solid footing into the virtual space!
 
 # What is the Secure Shell (SSH) Protocol?
 
